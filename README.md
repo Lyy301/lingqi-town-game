@@ -34,3 +34,11 @@ node main.ts   # Node.js 22+, then visit http://localhost:3000
 ## License
 
 MIT
+
+## make.fun bounty
+
+[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Lyy301/lingqi-town-game/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Lyy301/lingqi-town-game/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-open-world-game-20261224-0000
